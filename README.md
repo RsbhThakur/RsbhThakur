@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rsbhthakur">LinkedIn</a> ·
-  <a href="https://codeforces.com/profile/RsbhThakur1">Codeforces (1503)</a> ·
+  <a href="https://codeforces.com/profile/RsbhThakur1">Codeforces</a> ·
   <a href="https://stiri.in">Stiri</a> ·
   <a href="mailto:t.rishabh@iitg.ac.in">t.rishabh@iitg.ac.in</a>
 </p>
